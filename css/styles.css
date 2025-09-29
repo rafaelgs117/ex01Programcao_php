@@ -1,0 +1,27 @@
+/* styles.css - tema acinzentado */
+body { font-family: Arial, sans-serif; padding: 20px; background:#e0e0e0; color:#222; }
+.container { max-width:800px; margin:0 auto; background:#f9f9f9; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.08); }
+h1,h2 { color:#333; }
+a { color:#1a73e8; text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+.resultado-pos { background: #d6f5e3; color: #155724; padding:10px; border-radius:4px; }
+.resultado-neg { background: #f8d7da; color: #721c24; padding:10px; border-radius:4px; }
+.resultado-zero { background: #dce5f5; color: #0b5394; padding:10px; border-radius:4px; }
+
+.resultado-par { background: #fff3cd; color: #856404; padding:10px; border-radius:4px; }
+.resultado-impar { background: #ead6f5; color: #4b0082; padding:10px; border-radius:4px; }
+
+.success { background:#d6f5e3; color:#155724; padding:10px; border-radius:4px; }
+.error { background:#f8d7da; color:#721c24; padding:10px; border-radius:4px; }
+.warning { background:#fff3cd; color:#856404; padding:10px; border-radius:4px; }
+
+.small { font-size:0.9em; color:#555; margin-top:8px; }
+.form-row { margin-bottom:12px; }
+label { display:block; margin-bottom:6px; }
+input[type="text"], input[type="number"], input[type="email"], select { width:100%; padding:8px; border:1px solid #ccc; border-radius:4px; box-sizing:border-box; background:#fff; }
+button { padding:10px 14px; border:none; border-radius:6px; background:#1a73e8; color:#fff; cursor:pointer; }
+button.secondary { background:#6c757d; }
+.table { width:100%; border-collapse:collapse; margin-top:12px; }
+.table th, .table td { border:1px solid #e0e0e0; padding:8px; text-align:left; }
+.notice { font-size:0.9em; color:#555; margin-top:10px; }
